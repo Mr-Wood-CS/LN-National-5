@@ -49,7 +49,7 @@ names = ["Dopey", "Grumpy", "Doc"]
 print(len(names))  # 3
 ```
 
-The count can set the number of repetitions in a loop, as in `range(len(names))`. [Traversing a 1D Array](04-standard-algorithms/4.1-traversing-a-1d-array.md)
+The count can set the number of repetitions in a loop, as in `range(len(names))`.
 
 What does `len("AB1 2CD")` return?
 

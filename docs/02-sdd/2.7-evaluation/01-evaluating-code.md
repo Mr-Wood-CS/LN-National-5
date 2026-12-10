@@ -21,7 +21,7 @@ Compare the program's behaviour with its stated requirements. Start with the req
 
 ## Robustness
 
-Robustness is how well the program handles invalid inputs or other unexpected situations. Use [exceptional test data](../2.5-testing/01.md) to check whether the program responds appropriately and can continue.
+Robustness is how well the program handles invalid inputs or other unexpected situations. Use exceptional test data to check whether the program responds appropriately and can continue.
 
 | Exceptional input | Observed behaviour | What it shows |
 | --- | --- | --- |
@@ -32,6 +32,6 @@ A range check only runs once the input has been converted successfully. In this 
 
 ## Evidence from the source code
 
-Testing tells you what users experience. Reading the source code lets you assess whether constructs fit the task and whether another programmer can follow the solution. For example, five identical input operations are a candidate for a fixed loop, and an identifier such as `total_score` helps the reader understand what is being accumulated. [Evaluating Code Quality](02-evaluating-code-quality.md)
+Testing tells you what users experience. Reading the source code lets you assess whether constructs fit the task and whether another programmer can follow the solution. For example, five identical input operations are a candidate for a fixed loop, and an identifier such as `total_score` helps the reader understand what is being accumulated.
 
 [National 5 Computing Science course specification, page 5](https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-computing-science.pdf#page=6)

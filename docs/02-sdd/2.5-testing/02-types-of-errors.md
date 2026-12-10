@@ -91,5 +91,3 @@ Entering `11` displays **Rating accepted**, even though the expected result is *
 | Repeating a loop too few times | `range(1, 5)` produces the numbers 1 to 4 when you need 1 to 5. | Use `range(1, 6)`. |
 | Overwriting a running total | `total = number` leaves only the last number in `total`. | Use `total = total + number` inside the loop. |
 | Displaying the wrong variable | `print("Hello", age)` displays the user's age in the greeting. | Display `name` in the greeting. |
-
-[Back to Test Data and Test Tables](01.md)

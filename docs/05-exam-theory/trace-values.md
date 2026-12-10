@@ -48,5 +48,3 @@ What is displayed? Write down both variables after each assignment.
     Line 4 uses the updated value of `first`: `8 - 2 = 6`.
 
 ---
-
-[Back to Answering Code Questions](sdd-pupil-guide.md) · [Next: Check conditions](check-conditions.md)

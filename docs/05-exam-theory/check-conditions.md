@@ -47,5 +47,3 @@ For an inclusive valid range of 1 to 20:
     No. A number cannot be below 1 and above 20 at the same time. To detect either kind of invalid value, use **OR**.
 
 ---
-
-[Back to Answering Code Questions](sdd-pupil-guide.md) · [Next: Follow loops](follow-loops.md)

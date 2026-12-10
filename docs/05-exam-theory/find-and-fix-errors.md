@@ -25,5 +25,3 @@ For inputs **4, 7, 2**:
     3. Move `SET total TO 0` before `REPEAT 3 TIMES` so the total is initialised once.
 
 ---
-
-[Back to Answering Code Questions](sdd-pupil-guide.md)

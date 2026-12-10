@@ -121,7 +121,9 @@ The question paper has three sections. Section 1 is mandatory. You then complete
 
 ## Practical Assignment
 
-The practical assignment is worth 40 marks and must be completed within **six hours** under supervised open-book conditions. The time can be spread across several shorter sessions. [National 5 Computing Science course specification](https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-computing-science.pdf#page=18)
+The practical assignment is worth 40 marks and must be completed within **six hours** under supervised open-book conditions. The time can be spread across several shorter sessions.
+
+[National 5 Computing Science course specification](https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-computing-science.pdf#page=18)
 
 The assignment has three tasks. Task 1 is mandatory. You then complete either Task 2 or Task 3.
 

@@ -6,7 +6,9 @@ Use the same problem in each section, but represent it using a different notatio
 
 !!! info "Draw.io"
 
-    Use [draw.io](https://app.diagrams.net) to create your structure diagrams and flowcharts.
+    Use draw.io to create your structure diagrams and flowcharts.
+
+    [draw.io](https://app.diagrams.net)
 
     Export each diagram as an image and add it to your workbook.
 

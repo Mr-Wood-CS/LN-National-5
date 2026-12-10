@@ -18,5 +18,3 @@ Read the instruction before you read the code. Underline what your answer must c
     Your checklist is: initialise a total, input a score five times, add each score to the total, then display the final total.
 
 ---
-
-[Back to Answering Code Questions](sdd-pupil-guide.md) · [Next: Trace values](trace-values.md)

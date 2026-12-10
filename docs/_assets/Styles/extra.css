@@ -222,3 +222,25 @@ table.ascii-table th[scope="rowgroup"] {
     grid-template-columns: 1fr;
   }
 }
+
+.md-typeset .query-design-image {
+  display: block;
+  margin-inline: auto;
+}
+
+.md-typeset .query-design-table {
+  margin: 1em auto;
+  border-collapse: collapse;
+}
+
+.md-typeset .query-design-table th,
+.md-typeset .query-design-table td {
+  padding: 0.35em 0.6em;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.md-typeset .query-design-table thead th {
+  background-color: #edf4fd;
+}

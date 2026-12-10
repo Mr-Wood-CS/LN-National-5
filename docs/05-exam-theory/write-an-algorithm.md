@@ -29,5 +29,3 @@ Try writing your own algorithm before opening the solution.
     The zero quantity still counts as one of the four inputs. It adds nothing to the total.
 
 ---
-
-[Back to Answering Code Questions](sdd-pupil-guide.md) · [Next: Find and fix errors](find-and-fix-errors.md)

@@ -15,5 +15,3 @@ Use this structure when you need to explain a result:
 Use the variable names, values and line numbers from the actual question. A line number helps locate the evidence; explain what that line does as well.
 
 ---
-
-[Back to Answering Code Questions](sdd-pupil-guide.md) · [Next: Write an algorithm](write-an-algorithm.md)

@@ -58,5 +58,3 @@ The output is **13**.
 - Display `total` **after** the loop to show the final answer once.
 
 ---
-
-[Back to Answering Code Questions](sdd-pupil-guide.md) · [Next: Explain code](explain-code.md)
