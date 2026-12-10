@@ -244,3 +244,26 @@ table.ascii-table th[scope="rowgroup"] {
 .md-typeset .query-design-table thead th {
   background-color: #edf4fd;
 }
+
+.md-header__button.md-logo {
+  padding-block: 0;
+}
+
+.md-header__button.md-logo img {
+  height: 2rem;
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-header__inner {
+    padding-block-start: 0.3rem;
+  }
+
+  .md-header__button.md-logo {
+    margin-inline-end: 0;
+    padding-inline-end: 0;
+  }
+
+  [dir] .md-header__inner .md-header__title {
+    margin-inline-start: 0.25rem;
+  }
+}
